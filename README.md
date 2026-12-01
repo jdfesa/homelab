@@ -96,6 +96,7 @@ The README is in English. Other documents use Spanish prose, English headings, a
 - [Installed Services](docs/installed-services.md) — confirmed guests and host services, with unknowns clearly marked.
 - [Service Roadmap](docs/service-roadmap.md) — useful applications, dependencies, and resource trade-offs.
 - [Future Services](TODO.md) — selected future services with topology and deployment still pending; not part of the installed inventory.
+- [Future Ideas](ideas/README.md) — visual references and open questions to explore; not a deployment backlog.
 - [Not Planned](NOT-PLANNED.md) — services excluded under current conditions and criteria for reconsideration.
 - [Security and Access](docs/security-and-access.md) — SSH, data protection, and publication safeguards.
 - [Public Repository Guide](docs/publication-guide.md) — audited scope, ignore rules, known public exceptions and first-push checklist.
@@ -116,6 +117,7 @@ homelab/
 ├── scripts/              # Shared inventory tools and local test runner
 ├── tests/                # Shared inventory/privacy/layout tests only
 ├── resources/            # Shared reference material
+├── ideas/                # Inspiration and proposals to explore, not deployed
 ├── dsm/                  # Existing VM: observed scope and documentation still needed
 ├── media-server/         # Self-owned VM module: README, roadmap, docs, scripts, tests
 ├── homepage/             # Dedicated LXC: native Homepage portal

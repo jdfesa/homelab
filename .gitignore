@@ -10,6 +10,9 @@ secrets/
 .aws/
 .kube/
 
+# Referencias de origen de las ideas: conservarlas sólo en local.
+/ideas/links.md
+
 # Credenciales, claves y estado de herramientas.
 .env
 .env.*

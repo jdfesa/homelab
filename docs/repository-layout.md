@@ -1,6 +1,6 @@
 # Repository Layout
 
-**Status:** Workload ownership rules applied · **Updated:** 2026-10-19.
+**Status:** Workload ownership rules applied · **Updated:** 2026-12-01.
 
 ## Reference and Scope
 
@@ -16,6 +16,7 @@
 | `scripts/` | Inventario transversal y runner local de pruebas; README índice | Sí |
 | `tests/` | Pruebas comunes de inventario/privacidad/estructura; README índice | Sí |
 | `resources/` | Referencias compartidas, sin convertirlas en instrucciones; README índice | Revisar antes de publicar material de terceros |
+| `ideas/` | Ideas por explorar, preguntas abiertas y referencias de inspiración; no es un módulo ni un plan de despliegue | Sí, sólo material revisado |
 | `<workload>/` | VM/LXC con README, roadmap, guías, scripts y pruebas propios | Sí, sin runtime ni secretos |
 | `<workload>/.local/` | Evidencia privada, valores del sitio y notas de esa VM/LXC | No |
 | `.local/` | Inventarios privados del host y notas compartidas de acceso | No |
@@ -28,9 +29,9 @@
 
 - `README.md` en inglés.
 - Resto de documentos: cuerpo en español; títulos y encabezados en inglés.
-- Nombres de documentos en inglés `kebab-case`: `hardware-inventory.md`, no `inventario_hardware.md`.
-- Identificadores técnicos/nombres oficiales conservan su forma original.
-- `README.md`, `ROADMAP.md`, archivos fuente, `compose.yaml` y `.env.example` conservan sus nombres técnicos.
+- Nombres de archivos y directorios en inglés y `kebab-case`: minúsculas y palabras separadas por guiones, como `media-server/` y `hardware-inventory.md`.
+- Conservar los nombres convencionales del repo, como `README.md`, `AGENTS.md`, `TODO.md`, `NOT-PLANNED.md`, `ROADMAP.md`, `RUNBOOK.md` y `LICENSE`, y los nombres o patrones exigidos por herramientas y formatos, como `.gitignore`, `compose.yaml`, `.env.example` y `test_*.py`.
+- Los identificadores técnicos y nombres oficiales conservan su forma original.
 - Usar Markdown como fuente; generar PDF/Word solo si se necesita, sin reemplazar el archivo editable.
 - En cada documento cambiante, indicar fecha, alcance y estado: observed, proposed, pending o completed.
 - No presentar una app candidata como installed ni inferir capacidades de una VM solo por su nombre.
